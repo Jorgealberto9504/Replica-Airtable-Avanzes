@@ -149,7 +149,7 @@ export default function Login() {
           </form>
 
           {/* Link a Solicitud (ajustado a tu ruta) */}
-          <div className="mt-4 text-center text-sm">
+         {/*  <div className="mt-4 text-center text-sm">
             ¿No tienes cuenta?{' '}
             <button
               type="button"
@@ -158,7 +158,7 @@ export default function Login() {
             >
               Solicita tu acceso
             </button>
-          </div>
+          </div> */}
         </div>
       </div>
 
